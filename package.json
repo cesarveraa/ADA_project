@@ -1,0 +1,11 @@
+{
+  "name": "nodo-js",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Editor de grafos con algoritmos paso a paso",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node --test"
+  }
+}
