@@ -4,7 +4,7 @@ export const ALTO = 620;
 export const RADIO = 13;
 
 export const COLORES = {
-  tinta: '#10263b', arista: '#8aa0ad', papel: '#ffffff', visto: '#1f6fb2', actual: '#f2a900', resultado: '#d3203a', descartado: '#c9d4da',
+  tinta: '#f5faf3', arista: '#8fb898', papel: '#103a1b', visto: '#e3b3f2', actual: '#8b3a94', resultado: '#ffdb4d', descartado: '#4d7a58',
 };
 
 export function trazo(grafo, arista) {

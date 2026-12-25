@@ -56,7 +56,7 @@ Nació en 2024 como proyecto de la materia, hecho en equipo. En 2026 se agregó 
 
 Cesar Vera, Christian Mendoza, Ignacio Garcia y Manuel Delgadillo.
 
-La tipografía es [Overpass](https://github.com/RedHatOfficial/Overpass), con licencia SIL Open Font License.
+Las tipografías son [Overpass](https://github.com/RedHatOfficial/Overpass) y [Delius](https://fonts.google.com/specimen/Delius), con licencia SIL Open Font License.
 
 ## Contacto
 
