@@ -4,7 +4,7 @@ export const ALTO = 620;
 export const RADIO = 13;
 
 export const COLORES = {
-  tinta: '#f5faf3', arista: '#8fb898', papel: '#103a1b', visto: '#e3b3f2', actual: '#8b3a94', resultado: '#ffdb4d', descartado: '#4d7a58',
+  tinta: '#17142e', arista: '#9a9fb8', papel: '#ffffff', visto: '#7c2cf0', actual: '#7c2cf0', resultado: '#00a862', descartado: '#c3c7d8',
 };
 
 export function trazo(grafo, arista) {
@@ -46,7 +46,7 @@ export function pintarEnCanvas(ctx, grafo, paso = {}) {
   ctx.textBaseline = 'middle';
   ctx.lineJoin = 'round';
   const texto = (t, x, y, fuente, color) => {
-    ctx.font = `${fuente} Overpass, sans-serif`;
+    ctx.font = `${fuente} Geologica, sans-serif`;
     ctx.lineWidth = 6;
     ctx.strokeStyle = COLORES.papel;
     ctx.strokeText(t, x, y);
